@@ -1,11 +1,13 @@
 terraform {
 
-  backend "s3" {
-    bucket       = "account-vending-terraform-state"
-    key          = "day-one-backend/terraform.tfstate"
-    region       = "eu-west-1"
-    use_lockfile = true
-  }
+
+    backend "s3" {
+      bucket       = "test-practice-bucket-terraform-state"
+      key          = "web-app-ec2/terraform.tfstate"
+      region       = "eu-west-1"
+      dynamodb_table = "terraform-state-locks"
+  
+    }
   
   required_providers {
     aws = {
