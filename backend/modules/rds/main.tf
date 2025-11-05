@@ -9,8 +9,10 @@ Includes:
 */
 
 data "aws_rds_engine_version" "selected" {
-  engine  = var.db_settings.engine
-  version = var.db_settings.engine_version
+  engine             = var.db_settings.engine
+  version            = var.db_settings.engine_version
+  include_all        = true
+  default_only       = false
 }
 
 ## RDS Subnet Group
