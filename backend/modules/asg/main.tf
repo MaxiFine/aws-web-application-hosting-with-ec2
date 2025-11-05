@@ -120,8 +120,6 @@ resource "aws_autoscaling_group" "private_asg" {
     preferences {
       min_healthy_percentage = 90
     }
-
-    triggers = ["launch_template"]
   }
 
 }
