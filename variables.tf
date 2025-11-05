@@ -159,12 +159,13 @@ variable "db_settings" {
     username            = "postgres"
     name                = "web_scenario_db"
     engine              = "postgres"
-    engine_version      = "15.8"
+    engine_version      = "16.1"
     instance_class      = "db.t3.micro"
     storage_type        = "gp2"
     allocated_storage   = 20
     identifier_name     = "web-scenario-db-instance"
     multi_az_deployment = true
+    
   }
   
   validation {
